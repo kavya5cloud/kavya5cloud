@@ -14,10 +14,6 @@
 <div align="center">
 <table>
   <tr>
-    <td><a href="https://github.com/kavya5cloud/populr-main"><b>Populr</b></a></td>
-    <td>An AI CMO for teams that ship. It runs your marketing and only surfaces what moves your numbers. <a href="https://poplr-ai-beta.vercel.app">Live beta →</a></td>
-    <td><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d0e12?style=flat-square&logo=typescript&logoColor=8b95f0" /></td>
-  </tr>
   <tr>
     <td><a href="https://github.com/kavya5cloud/tama"><b>Tama</b></a></td>
     <td>Show it once, it does it again. A Chrome extension that learns a browser workflow from one demonstration and replays it.</td>
