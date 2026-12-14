@@ -8,3 +8,45 @@
   <a href="https://github.com/kavya5cloud"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0d0e12?style=flat-square&logo=github&logoColor=8b95f0" /></a>
   <a href="https://github.com/opencv/opencv/pulls?q=author%3Akavya5cloud"><img alt="OpenCV PRs" src="https://img.shields.io/badge/OpenCV_contributor-0d0e12?style=flat-square&logo=opencv&logoColor=8b95f0" /></a>
 </p>
+
+<h3 align="center">things i've built</h3>
+
+<div align="center">
+<table>
+  <tr>
+    <td><a href="https://github.com/kavya5cloud/populr-main"><b>Populr</b></a></td>
+    <td>An AI CMO for teams that ship. It runs your marketing and only surfaces what moves your numbers. <a href="https://poplr-ai-beta.vercel.app">Live beta →</a></td>
+    <td><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d0e12?style=flat-square&logo=typescript&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kavya5cloud/tama"><b>Tama</b></a></td>
+    <td>Show it once, it does it again. A Chrome extension that learns a browser workflow from one demonstration and replays it.</td>
+    <td><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0d0e12?style=flat-square&logo=javascript&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kavya5cloud/Babelfish"><b>Babelfish</b></a></td>
+    <td>Automated reverse engineering for undocumented binary protocols: raw hex captures in, an evidence-backed protocol model and a Rust parser out.</td>
+    <td><img alt="Rust" src="https://img.shields.io/badge/Rust-0d0e12?style=flat-square&logo=rust&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kavya5cloud/Rayleigh"><b>Rayleigh</b></a></td>
+    <td>Dimensional analysis for unannotated scientific Python. Infers physical units and flags contradictions like adding a speed to an acceleration.</td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kavya5cloud/glassbox"><b>Glassbox</b></a></td>
+    <td>Terminal-first DevTools for LLM applications.</td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kavya5cloud/arc"><b>Actions per Win</b></a></td>
+    <td>My ARC Prize 2026 paper: when agents should doubt their world models. Fully reproducible with one script.</td>
+    <td><img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-0d0e12?style=flat-square&logo=latex&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kavya5cloud/Base4"><b>Base4</b></a></td>
+    <td>A small experiment in storing data inside a molecule: reversible bits → A/C/G/T encoding with simulated corruption.</td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
+  </tr>
+</table>
+</div>
