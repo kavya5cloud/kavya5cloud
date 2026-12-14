@@ -11,9 +11,12 @@
 
 <h3 align="center">things i've built</h3>
 
+<p align="center">
+  <img alt="Project simulations: Populr, Tama, Babelfish, Rayleigh, Glassbox, Actions per Win, Base4" width="880" src="assets/kavya-lab.gif" />
+</p>
+
 <div align="center">
 <table>
-  <tr>
   <tr>
     <td><a href="https://github.com/kavya5cloud/tama"><b>Tama</b></a></td>
     <td>Show it once, it does it again. A Chrome extension that learns a browser workflow from one demonstration and replays it.</td>
