@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/kavya5cloud"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0d0e12?style=flat-square&logo=github&logoColor=8b95f0" /></a>
   <a href="https://github.com/opencv/opencv/pulls?q=author%3Akavya5cloud"><img alt="OpenCV PRs" src="https://img.shields.io/badge/OpenCV_contributor-0d0e12?style=flat-square&logo=opencv&logoColor=8b95f0" /></a>
-  <a href="https://github.com/scikit-hep/iminuit/pulls?q=author%3Akavya5cloud"><img alt="iminuit contributor" src="https://img.shields.io/badge/iminuit_contributor-0d0e12?style=flat-square&logo=cern&logoColor=8b95f0" /></a>
+  <a href="https://github.com/scikit-hep/iminuit/pulls?q=author%3Akavya5cloud"><img alt="iminuit contributor" src="https://img.shields.io/badge/iminuit_contributor-0d0e12?style=flat-square&logo=root&logoColor=8b95f0" /></a>
 </p>
 
 <h3 align="center">things i've built</h3>
