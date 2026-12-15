@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/kavya5cloud"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0d0e12?style=flat-square&logo=github&logoColor=8b95f0" /></a>
   <a href="https://github.com/opencv/opencv/pulls?q=author%3Akavya5cloud"><img alt="OpenCV PRs" src="https://img.shields.io/badge/OpenCV_contributor-0d0e12?style=flat-square&logo=opencv&logoColor=8b95f0" /></a>
+  <a href="https://github.com/scikit-hep/iminuit/pulls?q=author%3Akavya5cloud"><img alt="iminuit contributor" src="https://img.shields.io/badge/iminuit_contributor-0d0e12?style=flat-square&logo=cern&logoColor=8b95f0" /></a>
 </p>
 
 <h3 align="center">things i've built</h3>
@@ -46,6 +47,23 @@
     <td><a href="https://github.com/kavya5cloud/Base4"><b>Base4</b></a></td>
     <td>A small experiment in storing data inside a molecule: reversible bits → A/C/G/T encoding with simulated corruption.</td>
     <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
+  </tr>
+</table>
+</div>
+
+<h3 align="center">open source</h3>
+
+<div align="center">
+<table>
+  <tr>
+    <td><a href="https://github.com/scikit-hep/iminuit"><b>scikit-hep/iminuit</b></a></td>
+    <td>Contributor. The Python interface to CERN ROOT's Minuit2 fitting library. <a href="https://github.com/scikit-hep/iminuit/pull/1251">#1251</a>: raise an error when a <code>functools.partial</code> keyword binding hides parameters.</td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/opencv/opencv"><b>opencv/opencv</b></a></td>
+    <td>Contributor. Docs merged into 4.x and 5.x: <a href="https://github.com/opencv/opencv/pull/31463">#31463</a> fisheye skew coefficient, <a href="https://github.com/opencv/opencv/pull/31522">#31522</a> reading audio with videoio.</td>
+    <td><img alt="C++" src="https://img.shields.io/badge/C++-0d0e12?style=flat-square&logo=cplusplus&logoColor=8b95f0" /></td>
   </tr>
 </table>
 </div>
