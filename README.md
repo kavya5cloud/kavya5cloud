@@ -57,13 +57,28 @@
 <table>
   <tr>
     <td><a href="https://github.com/scikit-hep/iminuit"><b>scikit-hep/iminuit</b></a></td>
-    <td>Contributor. The Python interface to CERN ROOT's Minuit2 fitting library. <a href="https://github.com/scikit-hep/iminuit/pull/1251">#1251</a>: raise an error when a <code>functools.partial</code> keyword binding hides parameters.</td>
+    <td>Contributor. The Python interface to CERN ROOT's Minuit2 fitting library. Merged: <a href="https://github.com/scikit-hep/iminuit/pull/1251">#1251</a> raise an error when a <code>functools.partial</code> keyword binding hides parameters. In review: <a href="https://github.com/scikit-hep/iminuit/pull/1260">#1260</a> warn when a start value is moved away from a limit.</td>
     <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
   </tr>
   <tr>
     <td><a href="https://github.com/opencv/opencv"><b>opencv/opencv</b></a></td>
-    <td>Contributor. Docs merged into 4.x and 5.x: <a href="https://github.com/opencv/opencv/pull/31463">#31463</a> fisheye skew coefficient, <a href="https://github.com/opencv/opencv/pull/31522">#31522</a> reading audio with videoio.</td>
+    <td>Contributor. Docs merged into 4.x and 5.x: <a href="https://github.com/opencv/opencv/pull/31463">#31463</a> fisheye skew coefficient, <a href="https://github.com/opencv/opencv/pull/31522">#31522</a> reading audio with videoio. In review: <a href="https://github.com/opencv/opencv/pull/31449">#31449</a> Python regression test, <a href="https://github.com/opencv/opencv/pull/31450">#31450</a> resize sub-pixel shift note.</td>
     <td><img alt="C++" src="https://img.shields.io/badge/C++-0d0e12?style=flat-square&logo=cplusplus&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/scikit-hep/awkward"><b>scikit-hep/awkward</b></a></td>
+    <td>Arrays for nested, variable-length data in particle physics. In review: <a href="https://github.com/scikit-hep/awkward/pull/4775">#4775</a> make <code>from_json</code> raise on JSON integers above INT64_MAX instead of silently wrapping them.</td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/skyfielders/python-skyfield"><b>skyfielders/python-skyfield</b></a></td>
+    <td>Positions of stars and planets. In review: <a href="https://github.com/skyfielders/python-skyfield/pull/1164">#1164</a> document that <code>ra_mas_per_year</code> follows the Hipparcos/Gaia μα·cos δ convention.</td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/lightkurve/lightkurve"><b>lightkurve/lightkurve</b></a></td>
+    <td>Light curves from Kepler and TESS. In review: <a href="https://github.com/lightkurve/lightkurve/pull/1603">#1603</a> docs for <code>read_generic_lightcurve</code>.</td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-0d0e12?style=flat-square&logo=python&logoColor=8b95f0" /></td>
   </tr>
 </table>
 </div>
