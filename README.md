@@ -118,7 +118,7 @@
   <tr>
     <td><a href="https://github.com/Python-Markdown/markdown/issues/1753"><b>Python-Markdown</b> #1753</a></td>
     <td><code>slugify_unicode</code> garbles Indic heading ids; different words like काल and कल collide.</td>
-    <td>Fix in review: <a href="https://github.com/Python-Markdown/markdown/pull/1755">#1755</a></td>
+    <td>Merged : <a href="https://github.com/Python-Markdown/markdown/pull/1755">#1755</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/executablebooks/MyST-Parser/issues/1278"><b>MyST-Parser</b> #1278</a></td>
